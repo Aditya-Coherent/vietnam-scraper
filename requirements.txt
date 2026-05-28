@@ -1,0 +1,16 @@
+# Core HTTP / parsing
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# DuckDuckGo search (free fallback)
+duckduckgo-search>=6.0.0
+
+# Disk cache
+diskcache>=5.6.0
+
+# Bot-protected site scraping (optional — from sales-agent-draft)
+# scrapling>=0.2.0
+
+# .env loading
+python-dotenv>=1.0.0

@@ -1,0 +1,36 @@
+# Large raw data files
+output/dav_drugs_raw_*.json
+
+# Intermediate/temp files
+output/dav_importers_*.json
+output/dav_importers_*.csv
+output/dav_vn_importers_*.csv
+output/dav_gxp_*.csv
+output/dav_gxp_*.json
+output/vietnam-drugs-importer_*.csv
+output/vietnam-drugs-importer_*.json
+output/vietnam_pharma_importers_final_*.csv
+output/vietnam_pharma_importers_MASTER_*.csv
+output/vnpca_companies_*.json
+output/vnpca_companies_*.csv
+output/directory_contacts_*.csv
+output/all_revealed_contacts_*.csv
+output/vnpca_revealed_contacts_*.csv
+output/website_contacts_*.csv
+output/vietnam_pharma_contacts_FINAL.csv
+output/vietnam_pharma_ULTIMATE_*.csv
+output/directory_contacts_20260527_1810.csv
+output/searxng_emails_*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Env
+.env
+venv/
+env/
